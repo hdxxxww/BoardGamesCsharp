@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ru" data-bs-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>game - BoardGameWiki</title>
+    <link rel="stylesheet" href="../css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+
+    <header id="header-placeholder"></header>
+
+    <main class="container-md my-4 flex-grow-1">
+
+        <div class="row mb-5">
+            <div class="col-md-4 mb-4 mb-md-0">
+                <img src="" class="img-fluid rounded shadow" alt="">
+            </div>
+
+            <div class="col-md-8">
+                <div class="d-flex justify-content-between align-items-start mb-3">
+                    <h1 class="display-5 fw-bold mb-0">Игра</h1>
+                    <span class="badge bg-success fs-4">x / 10</span>
+                </div>
+
+                <p class="lead text-secondary mb-4">
+                    desc
+                </p>
+
+                <div class="card bg-dark border-secondary mb-4">
+                    <div class="card-body">
+                        <ul class="list-unstyled mb-0 row row-cols-1 row-cols-sm-2 g-3">
+                            <li class="col"><span class="text-secondary">Издатель:</span> xx</li>
+                            <li class="col"><span class="text-secondary">Год выпуска:</span> xxxx</li>
+                            <li class="col"><span class="text-secondary">Игроков:</span> x - x</li>
+                            <li class="col"><span class="text-secondary">Время партии:</span> x мин</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="card bg-dark border-secondary">
+                    <div class="card-body d-flex flex-column flex-sm-row align-items-center justify-content-between">
+                        <div class="mb-3 mb-sm-0">
+                            <h5 class="mb-1">Оцените игру</h5>
+                            <p class="text-secondary small mb-0">Поставьте оценку от 1 до 10</p>
+                        </div>
+                        <form class="d-flex gap-2 align-items-center">
+                            <input type="number" class="form-control bg-dark text-light border-secondary text-center"
+                                min="1" max="10" style="width: 80px;" placeholder="10">
+                            <button type="submit" class="btn btn-primary">Отправить</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-lg-7 mb-4">
+                <h3 class="mb-3 border-bottom border-secondary pb-2">Правила игры</h3>
+
+                <div class="accordion" id="rulesAccordion">
+
+                    <div class="accordion-item bg-dark border-secondary">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button bg-dark text-light border-secondary collapsed" type="button"
+                                data-bs-toggle="collapse" data-bs-target="#rule1">
+                                Подготовка к игре
+                            </button>
+                        </h2>
+                        <div id="rule1" class="accordion-collapse collapse" data-bs-parent="#rulesAccordion">
+                            <div class="accordion-body text-secondary">
+                                desc
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item bg-dark border-secondary">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button bg-dark text-light border-secondary collapsed" type="button"
+                                data-bs-toggle="collapse" data-bs-target="#rule2">
+                                Ход игры
+                            </button>
+                        </h2>
+                        <div id="rule2" class="accordion-collapse collapse" data-bs-parent="#rulesAccordion">
+                            <div class="accordion-body text-secondary">
+                                desc
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item bg-dark border-secondary">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button bg-dark text-light border-secondary collapsed" type="button"
+                                data-bs-toggle="collapse" data-bs-target="#rule3">
+                                Условия победы
+                            </button>
+                        </h2>
+                        <div id="rule3" class="accordion-collapse collapse" data-bs-parent="#rulesAccordion">
+                            <div class="accordion-body text-secondary">
+                                desc
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="mt-4">
+
+                <div class="mb-4">
+                    <div class="d-flex justify-content-between align-items-center mb-1">
+                        <div>
+                            <span class="fw-bold text-primary">name</span>
+                            <small class="text-secondary ms-2">date</small>
+                        </div>
+                        <div>
+                            <button class="btn btn-sm btn-outline-success py-0 px-2">👍 12</button>
+                            <button class="btn btn-sm btn-outline-secondary py-0 px-2">👎 1</button>
+                        </div>
+                    </div>
+
+                    <p class="mb-2 text-light">text</p>
+
+                    <div class="d-flex gap-3">
+                        <button class="btn btn-sm btn-link text-decoration-none p-0 text-secondary">Ответить</button>
+                        <button class="btn btn-sm btn-link text-decoration-none p-0 text-secondary"
+                            data-bs-toggle="collapse" data-bs-target="#replies-1">Свернуть ветку</button>
+                    </div>
+
+
+                    <div class="collapse" id="replies-1">
+                        <div class="border-start border-secondary border-2 ms-3 ps-3 mt-3">
+
+                            <div class="mb-3">
+                                <div class="d-flex justify-content-between align-items-center mb-1">
+                                    <div>
+                                        <span class="fw-bold text-info">name</span>
+                                        <small class="text-secondary ms-2">date</small>
+                                    </div>
+                                    <div>
+                                        <button class="btn btn-sm btn-outline-success py-0 px-2">👍 3</button>
+                                        <button class="btn btn-sm btn-outline-secondary py-0 px-2">👎 0</button>
+                                    </div>
+                                </div>
+                                <p class="mb-2 text-light">text
+                                </p>
+                                <button
+                                    class="btn btn-sm btn-link text-decoration-none p-0 text-secondary">Ответить</button>
+                            </div>
+
+                            <div class="mb-3">
+                                <div class="d-flex justify-content-between align-items-center mb-1">
+                                    <div>
+                                        <span class="fw-bold text-warning">name</span>
+                                        <small class="text-secondary ms-2">date</small>
+                                    </div>
+                                    <div>
+                                        <button class="btn btn-sm btn-outline-success py-0 px-2">👍 1</button>
+                                        <button class="btn btn-sm btn-outline-secondary py-0 px-2">👎 0</button>
+                                    </div>
+                                </div>
+                                <p class="mb-2 text-light">
+                                    <span class="text-info fw-bold">@name</span> text
+                                </p>
+                                <button
+                                    class="btn btn-sm btn-link text-decoration-none p-0 text-secondary">Ответить</button>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <hr class="border-secondary my-4">
+
+                <div class="mb-4">
+                    <div class="d-flex justify-content-between align-items-center mb-1">
+                        <div>
+                            <span class="fw-bold text-success">name</span>
+                            <small class="text-secondary ms-2">date</small>
+                        </div>
+                        <div>
+                            <button class="btn btn-sm btn-outline-success py-0 px-2">👍 5</button>
+                            <button class="btn btn-sm btn-outline-secondary py-0 px-2">👎 0</button>
+                        </div>
+                    </div>
+
+                    <p class="mb-2 text-light">text</p>
+
+                    <div class="d-flex gap-3">
+                        <button class="btn btn-sm btn-link text-decoration-none p-0 text-secondary">Ответить</button>
+                        <button class="btn btn-sm btn-link text-decoration-none p-0 text-secondary collapsed"
+                            data-bs-toggle="collapse" data-bs-target="#replies-2">Развернуть ветку</button>
+                    </div>
+
+                    <div class="collapse" id="replies-2">
+                        <div class="border-start border-secondary border-2 ms-3 ps-3 mt-3">
+                            <div class="mb-3">
+                                <div class="d-flex justify-content-between align-items-center mb-1">
+                                    <div>
+                                        <span class="fw-bold text-danger">name</span>
+                                        <small class="text-secondary ms-2">date</small>
+                                    </div>
+                                </div>
+                                <p class="mb-2 text-light">text</p>
+                                <button
+                                    class="btn btn-sm btn-link text-decoration-none p-0 text-secondary">Ответить</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </main>
+
+    <footer id="footer-placeholder" class="mt-auto"></footer>
+
+    <script src="../js/bootstrap.bundle.min.js"></script>
+    <script>
+        fetch('../includes/header.html')
+            .then(response => response.text())
+            .then(html => document.getElementById('header-placeholder').innerHTML = html)
+            .catch(error => console.error('Ошибка загрузки хедера:', error));
+
+        fetch('../includes/footer.html')
+            .then(response => response.text())
+            .then(html => document.getElementById('footer-placeholder').innerHTML = html)
+            .catch(error => console.error('Ошибка загрузки футера:', error));
+    </script>
+</body>
+
+</html>
