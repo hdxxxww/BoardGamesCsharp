@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ru" data-bs-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Уведомления - BoardGameWiki</title>
+    <link rel="stylesheet" href="../css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+
+    <header id="header-placeholder"></header>
+
+    <!DOCTYPE html>
+<html lang="ru" data-bs-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Уведомления - BoardGameWiki</title>
+    <link rel="stylesheet" href="../css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+
+    <header id="header-placeholder"></header>
+
+    <main class="container-md my-4 flex-grow-1">
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+
+                <div class="d-flex justify-content-between align-items-center mb-4">
+                    <h2 class="mb-0">Уведомления</h2>
+                    <button class="btn btn-sm btn-outline-secondary">Отметить все как прочитанные</button>
+                </div>
+
+                <div class="d-flex flex-column gap-3">
+
+                    <a href="game.html" class="text-decoration-none">
+                        <div class="card bg-dark border-secondary border-start border-4 border-primary shadow-sm hover-card">
+                            <div class="card-body p-3">
+                                <div class="d-flex justify-content-between align-items-center mb-2">
+                                    <div class="d-flex align-items-center gap-2">
+                                        <span class="fs-5">💬</span>
+                                        <h6 class="mb-0 text-light">Новый ответ</h6>
+                                    </div>
+                                    <small class="text-primary">5 минут назад</small>
+                                </div>
+                                <p class="mb-0 small text-secondary">
+                                    <strong>Vasya_Pupkin</strong> ответил вам в обсуждении игры <strong>game</strong>.
+                                </p>
+                            </div>
+                        </div>
+                    </a>
+
+                    <a href="game.html" class="text-decoration-none">
+                        <div class="card bg-dark border-secondary border-start border-4 border-primary shadow-sm hover-card">
+                            <div class="card-body p-3">
+                                <div class="d-flex justify-content-between align-items-center mb-2">
+                                    <div class="d-flex align-items-center gap-2">
+                                        <span class="fs-5">👍</span>
+                                        <h6 class="mb-0 text-light">Ваш отзыв оценили</h6>
+                                    </div>
+                                    <small class="text-primary">1 час назад</small>
+                                </div>
+                                <p class="mb-0 small text-secondary">
+                                    Кому-то понравился ваш отзыв на игру <strong>game</strong>.
+                                </p>
+                            </div>
+                        </div>
+                    </a>
+
+                    <a href="game.html" class="text-decoration-none">
+                        <div class="card bg-dark border-secondary shadow-sm hover-card opacity-75">
+                            <div class="card-body p-3">
+                                <div class="d-flex justify-content-between align-items-center mb-2">
+                                    <div class="d-flex align-items-center gap-2">
+                                        <span class="fs-5">✅</span>
+                                        <h6 class="mb-0 text-light">Игра одобрена!</h6>
+                                    </div>
+                                    <small class="text-secondary">Вчера</small>
+                                </div>
+                                <p class="mb-0 small text-secondary">
+                                    Игра <strong>game</strong>, которую вы предложили, была одобрена модератором.
+                                </p>
+                            </div>
+                        </div>
+                    </a>
+
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <footer id="footer-placeholder" class="mt-auto"></footer>
+
+    <script src="../js/bootstrap.bundle.min.js"></script>
+    <script>
+        fetch('../includes/header.html')
+            .then(response => response.text())
+            .then(html => document.getElementById('header-placeholder').innerHTML = html)
+            .catch(error => console.error('Ошибка загрузки хедера:', error));
+
+        fetch('../includes/footer.html')
+            .then(response => response.text())
+            .then(html => document.getElementById('footer-placeholder').innerHTML = html)
+            .catch(error => console.error('Ошибка загрузки футера:', error));
+    </script>
+</body>
+
+</html>
+
+    <footer id="footer-placeholder" class="mt-auto"></footer>
+
+    <script src="../js/bootstrap.bundle.min.js"></script>
+    <script>
+        fetch('../includes/header.html')
+            .then(response => response.text())
+            .then(html => document.getElementById('header-placeholder').innerHTML = html)
+            .catch(error => console.error('Ошибка загрузки хедера:', error));
+
+        fetch('../includes/footer.html')
+            .then(response => response.text())
+            .then(html => document.getElementById('footer-placeholder').innerHTML = html)
+            .catch(error => console.error('Ошибка загрузки футера:', error));
+    </script>
+</body>
+
+</html>
